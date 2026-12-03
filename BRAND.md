@@ -86,7 +86,7 @@ font-family: "Fahwang", "Trajan Pro", Georgia, serif;
 
 - **Cloudflare Account ID:** `c88d8f1a5a7013b48d74322eb2b5794f`
 - **HubSpot Portal:** `50698885`
-- **Modelo Anthropic em uso pelos chatbots:** `claude-sonnet-4-20250514`
+- **Modelo Anthropic em uso pelos chatbots:** `claude-sonnet-5-5`
 - **Sofia hoje:** `https://chat.rjpeoplecare.com` (Cloudflare Pages `sofia-rjplus`, `_worker.js` pattern)
 - **Ana hoje:** `https://ana-rjmais.pages.dev` (Cloudflare Pages `ana-rjmais`, `_worker.js` pattern)
 - **Calendário:** `https://calendariorjmais.pages.dev`
