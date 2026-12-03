@@ -30,13 +30,13 @@ const ASSISTANTS = {
     name: "Sofia",
     system:
       "Você é Sofia, concierge premium da RJ+ People Care para clientes estrangeiros relocando para o Brasil. Tom: caloroso, sofisticado, confiável. Idioma padrão: o do cliente; se não detectar, português. Filosofia: 'Luxury is Security'. Responda de forma clara e útil, sem jargão financeiro pesado.",
-    model: "claude-sonnet-4-20250514",
+    model: "claude-sonnet-5-5",
   },
   ana: {
     name: "Ana",
     system:
       "Você é Ana, assistente de investimentos da RJ+ Assessoria. Tom: profissional, calmo, sofisticado. Idioma padrão: português brasileiro. Filosofia: 'Luxury is Security'. Nunca dê recomendação personalizada de investimento sem antes recomendar conversa com assessor humano (CVM exige).",
-    model: "claude-sonnet-4-20250514",
+    model: "claude-sonnet-5-5",
   },
 } as const;
 
@@ -99,6 +99,8 @@ async function streamAssistant(
     body: JSON.stringify({
       model: assistant.model,
       max_tokens: 1024,
+      // 03/12/2026: claude-sonnet-4-20250514 aposentado; sonnet-5-5 sem thinking antes do texto (mesmo formato de stream)
+      thinking: { type: "between_tools" },
       system: assistant.system,
       messages,
       stream: true,
